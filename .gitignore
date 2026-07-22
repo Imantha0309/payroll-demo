@@ -9,12 +9,9 @@
 /auth.json
 
 # Environment files
-.env
 .env.backup
-.env.production
 
 # IDE & Editor
-/.vscode
 /.idea
 /.phpactor.json
 /.fleet
@@ -35,3 +32,4 @@ Thumbs.db
 # Build artifacts
 /dist
 /build
+config.bat
